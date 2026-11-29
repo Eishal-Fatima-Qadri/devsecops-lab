@@ -1,5 +1,4 @@
-// Settings for the payment provider.
-// MISTAKE (on purpose): the API key is written directly in the code.
+// Settings for the payment provider. The key comes from the environment.
 module.exports = {
-  paymentApiKey: 'Rk7Qx2Vm9Lt4Zw8Hn3Bc6Fy1Ja5PdXeT',
+  paymentApiKey: process.env.PAYMENT_API_KEY,
 };
